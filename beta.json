@@ -1,0 +1,12 @@
+{
+  "_note": "beta channel stub · populated when first beta release publishes",
+  "manifest_version": 2,
+  "target_app": "iclab-platform",
+  "package_type": "bundle",
+  "platform": "any",
+  "version": "3.0.4",
+  "channel": "beta",
+  "released_at": "2026-05-20T12:48:00Z",
+  "payload_refs": [],
+  "components": [{"name": "iclab-platform", "files": "ghcr.io/identifycapacity/iclab-platform:3.0.4", "install_target": "docker://iclab-platform"}]
+}
