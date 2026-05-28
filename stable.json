@@ -3,19 +3,19 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.21",
+  "version": "3.0.22",
   "channel": "stable",
   "released_at": "2026-05-28T02:30:00Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.21",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.22",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.21",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.22",
       "install_target": "docker://iclab-platform"
     }
   ],
