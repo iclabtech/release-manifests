@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.22",
+  "version": "3.0.23",
   "channel": "stable",
-  "released_at": "2026-05-28T02:30:00Z",
+  "released_at": "2026-05-28T06:05:00Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.22",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.23",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.22",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.23",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 750,
-  "release_notes": "v3.0.21 — Standalone Updater: the online-update apply now completes autonomously. The updater runs in its own compose project, so a platform version-recreate no longer SIGTERMs the updater mid-orchestration (the prior stall that left the platform down)."
+  "release_notes": "v3.0.23 - Camera integration improvements. UniFi Protect camera imports now record a clear diagnostic trail, so a camera that arrives without a live stream is reported in the logs instead of failing silently. ONVIF cameras now have their secondary (low-resolution) stream filled in automatically when they are added, improving recording efficiency and snapshot reliability."
 }
