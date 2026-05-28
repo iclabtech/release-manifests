@@ -1,0 +1,43 @@
+{
+  "manifest_version": 2,
+  "target_app": "iclab-iot-system",
+  "package_type": "bundle",
+  "platform": "any",
+  "version": "v0.2.10",
+  "min_from_version": "v0.2.0",
+  "min_updater_version": "v0.2.10",
+
+  "channel": "stable",
+  "released_at": "2026-05-28T17:10:00Z",
+  "changelog_url": "https://docs.identifycapacity.com/iot/changelog/v0.2.10",
+  "critical_security": false,
+
+  "payload_refs": [
+    {
+      "name": "iot-system-image",
+      "kind": "docker-image",
+      "source": "ghcr:ghcr.io/identifycapacity/iclab-iot-system:v0.2.10",
+      "image_digest": "sha256:63ad6ce46c974c38080879a5fbd44320102b30a4cac4dd942ad47bbc52e99c60",
+      "size_bytes": 192033942
+    }
+  ],
+
+  "components": [
+    {
+      "name": "iclab-iot-system",
+      "service": null,
+      "files": "iot-system-image",
+      "install_target": "docker://ghcr.io/identifycapacity/iclab-iot-system:v0.2.10",
+      "health_url": "http://localhost:9444/api/health"
+    }
+  ],
+
+  "support_files": [],
+  "db_migrations": true,
+  "rollback_supported": true,
+  "estimated_size_mb": 192,
+  "release_notes": "ICLab IoT Manager v0.2.10 — first installable + online-update-capable release. Online apply = GHCR docker-login (D7) + compose --pull (Lane A updater). Per D17: reuses the iclab online-update infra, separate manifest file + target_app=iclab-iot-system double-isolation; Platform /stable.json untouched.",
+
+  "differential_from": null,
+  "patches": []
+}
