@@ -3,21 +3,21 @@
   "target_app": "iclab-iot-system",
   "package_type": "bundle",
   "platform": "any",
-  "version": "v0.2.11",
+  "version": "v0.2.12",
   "min_from_version": "v0.2.0",
   "min_updater_version": "v0.2.10",
 
   "channel": "stable",
-  "released_at": "2026-05-28T17:16:00Z",
-  "changelog_url": "https://docs.identifycapacity.com/iot/changelog/v0.2.11",
+  "released_at": "2026-05-29T13:05:00Z",
+  "changelog_url": "https://docs.identifycapacity.com/iot/changelog/v0.2.12",
   "critical_security": false,
 
   "payload_refs": [
     {
       "name": "iot-system-image",
       "kind": "docker-image",
-      "source": "ghcr:ghcr.io/identifycapacity/iclab-iot-system:v0.2.11",
-      "image_digest": "sha256:27714b06ba7979d5118970b4886b8a147ec55f2f9e3ac2e4509beeaf798278ee",
+      "source": "ghcr:ghcr.io/identifycapacity/iclab-iot-system:v0.2.12",
+      "image_digest": "sha256:890cf519c757ff9ac9a55a3363c1f77f5ba962d10ca5badf7fafc3a33ff57eda",
       "size_bytes": 192034300
     }
   ],
@@ -27,7 +27,7 @@
       "name": "iclab-iot-system",
       "service": null,
       "files": "iot-system-image",
-      "install_target": "docker://ghcr.io/identifycapacity/iclab-iot-system:v0.2.11",
+      "install_target": "docker://ghcr.io/identifycapacity/iclab-iot-system:v0.2.12",
       "health_url": "http://localhost:9444/api/health"
     }
   ],
@@ -36,7 +36,7 @@
   "db_migrations": true,
   "rollback_supported": true,
   "estimated_size_mb": 192,
-  "release_notes": "ICLab IoT Manager v0.2.11 — online-update proof target (version bump over v0.2.10, identical code) mirroring the Platform v3.0.24->v3.0.25 proof: a v0.2.10 install self-pulls v0.2.11 via the in-app updater. Per D17: separate IoT manifest file + target_app=iclab-iot-system; Platform /stable.json untouched.",
+  "release_notes": "ICLab IoT Manager v0.2.12 — online-update proof target carrying the Bug-B fix. Both v0.2.11 (install base) and v0.2.12 bake docker CLI 28.5.2 + compose v2.39.1 into the iclab-iot-system image so the (separate, D4) updater container can shell out to `docker compose` and self-update. A v0.2.11 install self-pulls v0.2.12 via the in-app updater, proving online-update end-to-end. Per D17: separate IoT manifest + target_app=iclab-iot-system; Platform /stable.json untouched.",
 
   "differential_from": null,
   "patches": []
