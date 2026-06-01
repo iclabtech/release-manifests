@@ -4,7 +4,7 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.32",
+  "version": "3.0.33",
   "channel": "beta",
   "released_at": "2026-06-01T20:00:00Z",
   "min_from_version": "3.0.0",
@@ -16,12 +16,12 @@
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.32",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.33",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 780,
-  "release_notes": "v3.0.32 - online-updater transition test build (BUG-UC1 fix verification). No functional change vs 3.0.31."
+  "release_notes": "v3.0.33 - online-updater transition test build (BUG-UC1 fix verification). No functional change vs 3.0.31."
 }
