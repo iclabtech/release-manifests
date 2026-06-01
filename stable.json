@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.25",
+  "version": "3.0.30",
   "channel": "stable",
-  "released_at": "2026-05-28T11:00:00Z",
+  "released_at": "2026-06-01T19:00:00Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.25",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.30",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.25",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.30",
       "install_target": "docker://iclab-platform"
     }
   ],
-  "db_migrations": false,
+  "db_migrations": true,
   "rollback_supported": true,
-  "estimated_size_mb": 750,
-  "release_notes": "v3.0.25 - Maintenance update. Confirms the in-product Update System delivers new versions automatically, with no manual steps required."
+  "estimated_size_mb": 780,
+  "release_notes": "v3.0.30 - Widget Composer v1: build line/stat/table/gauge widgets over IoT + CCTV-count sources, transforms, CSV/PDF reports, per-widget actions, hub-badge & What's-New. Hub enroll-on-add + device sync. No manual steps - the in-product Update System pulls and applies automatically."
 }
