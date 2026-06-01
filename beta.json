@@ -1,12 +1,27 @@
 {
-  "_note": "beta channel stub · populated when first beta release publishes",
+  "_note": "beta channel · used for cohort bed validation of the online updater (BUG-UC1 fix). Not customer-facing.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.4",
+  "version": "3.0.32",
   "channel": "beta",
-  "released_at": "2026-05-20T12:48:00Z",
+  "released_at": "2026-06-01T20:00:00Z",
+  "min_from_version": "3.0.0",
+  "min_updater_version": "2.0.0",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.31",
+  "critical_security": false,
   "payload_refs": [],
-  "components": [{"name": "iclab-platform", "files": "ghcr.io/identifycapacity/iclab-platform:3.0.4", "install_target": "docker://iclab-platform"}]
+  "components": [
+    {
+      "name": "iclab-platform",
+      "service": null,
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.32",
+      "install_target": "docker://iclab-platform"
+    }
+  ],
+  "db_migrations": false,
+  "rollback_supported": true,
+  "estimated_size_mb": 780,
+  "release_notes": "v3.0.32 - online-updater transition test build (BUG-UC1 fix verification). No functional change vs 3.0.31."
 }
