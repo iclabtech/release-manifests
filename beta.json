@@ -1,26 +1,27 @@
 {
+  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.36.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.35",
+  "version": "3.0.36",
   "channel": "beta",
-  "released_at": "2026-06-03T15:56:12Z",
+  "released_at": "2026-06-03T20:02:10Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.35",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.36",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.35",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.36",
       "install_target": "docker://iclab-platform"
     }
   ],
-  "db_migrations": true,
+  "db_migrations": false,
   "rollback_supported": true,
-  "estimated_size_mb": 800,
-  "release_notes": "v3.0.35 - VCA Ubiquiti adapter + demo2 webhook. UniFi Protect smart events (person/vehicle/animal/motion) flow natively as a VCA source into rules, Live Events and recordings. New two-mode Trigger UI (VCA vs AI-Engine) with object-class/rule filters and a camera picker. New Record rule-action + capability-driven action picker. Event-Manager webhooks work again over a dedicated plain-HTTP port. Backlog: Server widget host path + label, updater status fix, offline help + Manual. No manual steps - the in-product Update System pulls and applies."
+  "estimated_size_mb": 780,
+  "release_notes": "v3.0.36 - VCA reliability and accuracy fixes. UniFi Protect smart-event (VCA) triggers now connect and fire reliably, and detection counts are accurate: each trigger counts only on its own bound cameras, webhook triggers no longer pick up VCA events, and a single detection is counted once (no multi-frame inflation). Also: timezone-safe rule cooldowns so actions run on sustained events, Minimum Confidence now shows for AI-Engine triggers, a clearer \"You are running vX\" update message, and a smoother Widget Composer live preview. No manual steps - the in-product Update System pulls and applies automatically."
 }
