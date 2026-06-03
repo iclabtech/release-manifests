@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.30",
+  "version": "3.0.35",
   "channel": "stable",
-  "released_at": "2026-06-01T19:00:00Z",
+  "released_at": "2026-06-03T15:49:41Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.30",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.35",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.30",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.35",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": true,
   "rollback_supported": true,
-  "estimated_size_mb": 780,
-  "release_notes": "v3.0.30 - Widget Composer v1: build line/stat/table/gauge widgets over IoT + CCTV-count sources, transforms, CSV/PDF reports, per-widget actions, hub-badge & What's-New. Hub enroll-on-add + device sync. No manual steps - the in-product Update System pulls and applies automatically."
+  "estimated_size_mb": 800,
+  "release_notes": "v3.0.35 - VCA Ubiquiti adapter + demo2 webhook. ICLab now reads UniFi Protect smart events (person/vehicle/animal/motion) natively as a VCA source - straight into the same rules, Live Events and recordings as every other camera. New two-mode Trigger UI (VCA Trigger vs AI-Engine Trigger) with object-class and rule filters and a camera picker. New Record rule-action and a capability-driven action picker. Event-Manager webhooks work again over a dedicated plain-HTTP port. Backlog: Server widget host recording path + host label, updater status fix, offline help bundle + Manual. No manual steps - the in-product Update System pulls and applies automatically."
 }
