@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.36",
+  "version": "3.0.37",
   "channel": "stable",
-  "released_at": "2026-06-03T20:02:10Z",
+  "released_at": "2026-06-04T17:48:54Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.36",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.37",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.36",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.37",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.36 - VCA reliability and accuracy fixes. UniFi Protect smart-event (VCA) triggers now connect and fire reliably, and detection counts are accurate: each trigger counts only on its own bound cameras, webhook triggers no longer pick up VCA events, and a single detection is counted once (no multi-frame inflation). Also: timezone-safe rule cooldowns so actions run on sustained events, Minimum Confidence now shows for AI-Engine triggers, a clearer \"You are running vX\" update message, and a smoother Widget Composer live preview. No manual steps - the in-product Update System pulls and applies automatically."
+  "release_notes": "v3.0.37: saved dashboards reopen correctly; camera-compatibility ticks in trigger setup; recording quality honored with honest low-stream handling and accurate segment bookkeeping; alerts persist until acknowledged with new history view; complete offline help and manual."
 }
