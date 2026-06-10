@@ -1,27 +1,27 @@
 {
-  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.37.",
+  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.38.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.37",
+  "version": "3.0.38",
   "channel": "beta",
-  "released_at": "2026-06-04T17:48:54Z",
+  "released_at": "2026-06-10T04:49:40Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.37",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.38",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.37",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.38",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 780,
-  "release_notes": "v3.0.37: saved dashboards reopen correctly; camera-compatibility ticks in trigger setup; recording quality honored with honest low-stream handling and accurate segment bookkeeping; alerts persist until acknowledged with new history view; complete offline help and manual."
+  "release_notes": "v3.0.38: Draw detection lines and zones directly on your camera image - lines, rectangles, polygons and exclusion zones - which are written to the camera and drive your triggers, alerts and recordings. Choose People or Vehicles per rule, set a crossing direction, and get honest feedback if a camera rejects a drawing. New live detection overlay shows boxes gliding over people and vehicles on a camera's live view without interrupting the main video. More reliable low-bandwidth camera streams. This release focuses on Hikvision cameras; more brands to follow."
 }
