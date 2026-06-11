@@ -1,27 +1,27 @@
 {
-  "_note": "beta channel - cohort/z400+r310 bed validation. Mirrors stable for v3.0.41.",
+  "_note": "beta channel - cohort/z400+r310 bed validation. Mirrors stable for v3.0.42.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.41",
+  "version": "3.0.42",
   "channel": "beta",
-  "released_at": "2026-06-11T13:26:05Z",
+  "released_at": "2026-06-11T14:32:28Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.41",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.42",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.41",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.42",
       "install_target": "docker://iclab-platform"
     }
   ],
-  "db_migrations": true,
+  "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.41: Licensing is now enforced across the platform - the features and device counts available to you match your license, with a clear view of usage against your entitlements and helpful prompts when a limit is reached. Video analytics improvements: added support for Tiandy camera analytics (motion and tamper events, plus on-camera detection regions) and improved reliability of the AI analytics integration. This update applies database changes automatically during the upgrade."
+  "release_notes": "v3.0.42: Reliability and completeness improvements for camera video analytics and license alerts. Tiandy camera analytics now ingest events reliably (the analytics worker recovers gracefully from camera subscription-slot contention instead of stopping), and Tiandy tripwire/line-crossing rules can now be drawn and saved from the geometry editor with correct on-video overlay alignment. License-alert settings now show a clear indicator of whether email sending is configured, with the alert recipient managed as a simple email field. The update service now reports the actual running version accurately after any change."
 }
