@@ -1,27 +1,27 @@
 {
-  "_note": "beta channel - cohort/z400+r310 bed validation. Mirrors stable for v3.0.42.",
+  "_note": "beta channel - mirrors stable for v3.0.44 (Tiandy editor-Save release).",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.42",
+  "version": "3.0.44",
   "channel": "beta",
-  "released_at": "2026-06-11T14:32:28Z",
+  "released_at": "2026-06-11T17:58:00Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.42",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.44",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.42",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.44",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.42: Reliability and completeness improvements for camera video analytics and license alerts. Tiandy camera analytics now ingest events reliably (the analytics worker recovers gracefully from camera subscription-slot contention instead of stopping), and Tiandy tripwire/line-crossing rules can now be drawn and saved from the geometry editor with correct on-video overlay alignment. License-alert settings now show a clear indicator of whether email sending is configured, with the alert recipient managed as a simple email field. The update service now reports the actual running version accurately after any change."
+  "release_notes": "v3.0.44: Tiandy camera analytics rules can now be drawn and saved directly from the geometry editor (line/tripwire and region rules persist to the camera with correct on-video overlay alignment), and analytics rules save reliably even while the camera's smart engine is running. License alerts continue to show a clear email-configured indicator. Background reliability improvements to the AI analytics connection and the update service. This update has no database changes."
 }
