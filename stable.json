@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.40",
+  "version": "3.0.41",
   "channel": "stable",
-  "released_at": "2026-06-11T03:46:24Z",
+  "released_at": "2026-06-11T13:26:05Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.40",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.41",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.40",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.41",
       "install_target": "docker://iclab-platform"
     }
   ],
-  "db_migrations": false,
+  "db_migrations": true,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.40: Detection email alerts now include an exact cropped snapshot of the moment that triggered them - the precise frame the camera flagged, not just the latest live image - so you can see at a glance what set off the alert. More reliable detection streams: healthy camera analytics are now left running undisturbed instead of being periodically re-initialised, reducing interruptions and dropped detections. Improved analytics stability after restarts."
+  "release_notes": "v3.0.41: Licensing is now enforced across the platform - the features and device counts available to you match your license, with a clear view of usage against your entitlements and helpful prompts when a limit is reached. Video analytics improvements: added support for Tiandy camera analytics (motion and tamper events, plus on-camera detection regions) and improved reliability of the AI analytics integration. This update applies database changes automatically during the upgrade."
 }
