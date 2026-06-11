@@ -1,27 +1,27 @@
 {
-  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.38.",
+  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.40.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.38",
+  "version": "3.0.40",
   "channel": "beta",
-  "released_at": "2026-06-10T04:49:40Z",
+  "released_at": "2026-06-11T03:46:24Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.38",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.40",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.38",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.40",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
-  "estimated_size_mb": 780,
-  "release_notes": "v3.0.38: Draw detection lines and zones directly on your camera image - lines, rectangles, polygons and exclusion zones - which are written to the camera and drive your triggers, alerts and recordings. Choose People or Vehicles per rule, set a crossing direction, and get honest feedback if a camera rejects a drawing. New live detection overlay shows boxes gliding over people and vehicles on a camera's live view without interrupting the main video. More reliable low-bandwidth camera streams. This release focuses on Hikvision cameras; more brands to follow."
+  "estimated_size_mb": 800,
+  "release_notes": "v3.0.40: Detection email alerts now include an exact cropped snapshot of the moment that triggered them - the precise frame the camera flagged, not just the latest live image - so you can see at a glance what set off the alert. More reliable detection streams: healthy camera analytics are now left running undisturbed instead of being periodically re-initialised, reducing interruptions and dropped detections. Improved analytics stability after restarts."
 }
