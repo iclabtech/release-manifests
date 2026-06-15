@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.44",
+  "version": "3.0.45",
   "channel": "stable",
-  "released_at": "2026-06-11T17:58:00Z",
+  "released_at": "2026-06-15T12:36:01Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.44",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.45",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.44",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.45",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.44: Tiandy camera analytics rules can now be drawn and saved directly from the geometry editor (line/tripwire and region rules persist to the camera with correct on-video overlay alignment), and analytics rules save reliably even while the camera's smart engine is running. License alerts continue to show a clear email-configured indicator. Background reliability improvements to the AI analytics connection and the update service. This update has no database changes."
+  "release_notes": "v3.0.45: Tiandy camera support is now complete - line/tripwire and region analytics detect and report events reliably across all cameras, with accurate per-event counting and clean rule management from the editor. The License Plate and Facial Recognition mini-applications now open correctly in their own browser tab. Additional reliability and accuracy refinements. This update has no database changes."
 }
