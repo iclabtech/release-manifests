@@ -1,0 +1,22 @@
+{
+  "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1). NOT public. Sprint 3.1.0-c2 close milestone.",
+  "manifest_version": 2,
+  "target_app": "iclab-platform",
+  "package_type": "bundle",
+  "platform": "any",
+  "version": "3.0.50",
+  "channel": "dev",
+  "released_at": "2026-06-26T20:45:39Z",
+  "min_from_version": "3.0.0",
+  "min_updater_version": "2.0.0",
+  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.50",
+  "critical_security": false,
+  "payload_refs": [],
+  "components": [
+    { "name": "iclab-platform", "service": null, "files": "ghcr.io/identifycapacity/iclab-platform:3.0.50", "install_target": "docker://iclab-platform" }
+  ],
+  "db_migrations": false,
+  "rollback_supported": true,
+  "estimated_size_mb": 800,
+  "release_notes": "v3.0.50 INTERNAL milestone - caps the 4-phase federation arc. Federated Service Tree: 4-node live video streaming into one dashboard, federated object edit/delete, federated events audit log (who/what/where), async command tray. Internal test-bed channel only; 3.1.0 reserved for public."
+}
