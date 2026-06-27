@@ -4,9 +4,9 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.53",
+  "version": "3.0.54",
   "channel": "dev",
-  "released_at": "2026-06-27T18:40:41Z",
+  "released_at": "2026-06-27T00:00:00Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
   "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.53",
@@ -23,5 +23,7 @@
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.53 INTERNAL fix-release - federation boot resilience. A bed recreate or upgrade no longer risks wiping an edge's federated identity: identity is preserved on transient disconnects, an edge never regenerates the central certificate authority, and a retired node's terminal status is held. Internal test-bed channel only; customers remain on stable 3.0.46."
+  "release_notes": "v3.0.53 INTERNAL fix-release - federation boot resilience. A bed recreate or upgrade no longer risks wiping an edge's federated identity: identity is preserved on transient disconnects, an edge never regenerates the central certificate authority, and a retired node's terminal status is held. Internal test-bed channel only; customers remain on stable 3.0.46.",
+  "image": "ghcr.io/identifycapacity/iclab-platform:3.0.54",
+  "changelog": "v3.0.54 INTERNAL - Fleet Manager node version column (Manage tab); migration cascade-safe fix."
 }
