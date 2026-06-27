@@ -1,22 +1,22 @@
 {
-  "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1). NOT public. Sprint 3.1.0-c2 close milestone.",
+  "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1/iclab2). NOT public. Federation 2.0 micro-sprint.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.50",
+  "version": "3.0.52",
   "channel": "dev",
-  "released_at": "2026-06-26T20:45:39Z",
+  "released_at": "2026-06-27T17:30:01Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.50",
+  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.52",
   "critical_security": false,
   "payload_refs": [],
   "components": [
-    { "name": "iclab-platform", "service": null, "files": "ghcr.io/identifycapacity/iclab-platform:3.0.50", "install_target": "docker://iclab-platform" }
+    { "name": "iclab-platform", "service": null, "files": "ghcr.io/identifycapacity/iclab-platform:3.0.52", "install_target": "docker://iclab-platform" }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.50 INTERNAL milestone - caps the 4-phase federation arc. Federated Service Tree: 4-node live video streaming into one dashboard, federated object edit/delete, federated events audit log (who/what/where), async command tray. Internal test-bed channel only; 3.1.0 reserved for public."
+  "release_notes": "v3.0.52 INTERNAL - Federation 2.0 node-lifecycle governance. A node that disconnects or leaves the federation no longer has its resources served or streamed: link-state classification, serve-gate, alerting, queued-writes-on-reconnect, graceful Leave and forced Retire, sweep escalation, and a one-click Re-join (reconcile) that re-issues a node certificate while preserving its identity and resources. Internal test-bed channel only; customers remain on stable 3.0.46."
 }
