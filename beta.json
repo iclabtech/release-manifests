@@ -1,27 +1,27 @@
 {
-  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.46.",
+  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.58.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.46",
+  "version": "3.0.58",
   "channel": "beta",
-  "released_at": "2026-06-18T12:37:03Z",
+  "released_at": "2026-07-07T21:43:02Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.46",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.58",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.46",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.58",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.46 - CVEDIA-RT analytics now flow into ICLab. Tripwire line-crossing and behavioral events are detected, matched, and counted on your dashboard widgets. A new AI Engine Health view shows each camera's AI pipeline status (instance, streaming, watching) with latency and traffic-light health - so you can confirm the engine is working per camera without opening the engine's admin page. Hikvision smart-VCA tripwires are now selectable. Plus cross-host streaming reliability fixes and accurate version reporting. No manual steps - the in-product Update System pulls and applies automatically."
+  "release_notes": "v3.0.58 - Federation parity across sites. Every object - dashboards, users, cameras, events, IoT devices, hubs, rules, widgets and more - now behaves the same whether it lives on this site or on another connected site: the same right-click actions, the same editors, and full create and edit across sites. Federated users open the federated user management view, the widget composer can create a widget directly on a chosen site, and federated event details open cleanly. Plus first-screen rendering and stability hardening for a smooth load. No manual steps - the in-product Update System pulls and applies automatically."
 }
