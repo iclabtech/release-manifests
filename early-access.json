@@ -5,7 +5,7 @@
   "package_type": "bundle",
   "platform": "any",
   "version": "3.0.59",
-  "channel": "beta",
+  "channel": "early-access",
   "released_at": "2026-07-08T14:34:43Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
@@ -23,5 +23,6 @@
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.58 - Federation parity across sites. Every object - dashboards, users, cameras, events, IoT devices, hubs, rules, widgets and more - now behaves the same whether it lives on this site or on another connected site: the same right-click actions, the same editors, and full create and edit across sites. Federated users open the federated user management view, the widget composer can create a widget directly on a chosen site, and federated event details open cleanly. Plus first-screen rendering and stability hardening for a smooth load. No manual steps - the in-product Update System pulls and applies automatically."
+  "release_notes": "v3.0.58 - Federation parity across sites. Every object - dashboards, users, cameras, events, IoT devices, hubs, rules, widgets and more - now behaves the same whether it lives on this site or on another connected site: the same right-click actions, the same editors, and full create and edit across sites. Federated users open the federated user management view, the widget composer can create a widget directly on a chosen site, and federated event details open cleanly. Plus first-screen rendering and stability hardening for a smooth load. No manual steps - the in-product Update System pulls and applies automatically.",
+  "authorized": false
 }
