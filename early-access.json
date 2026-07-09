@@ -1,28 +1,28 @@
 {
-  "_note": "beta channel - cohort/z400 bed validation. Mirrors stable for v3.0.58.",
+  "_note": "early-access channel - manifest-gated (authorized:false per D175). Mirrors stable version for bed validation.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.59",
+  "version": "3.0.61",
   "channel": "early-access",
-  "released_at": "2026-07-08T14:34:43Z",
+  "released_at": "2026-07-09T08:26:59Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.59",
+  "changelog_url": "https://github.com/IdentifyCapacity/iclab-platform/releases/tag/v3.0.61",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.59",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.61",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.58 - Federation parity across sites. Every object - dashboards, users, cameras, events, IoT devices, hubs, rules, widgets and more - now behaves the same whether it lives on this site or on another connected site: the same right-click actions, the same editors, and full create and edit across sites. Federated users open the federated user management view, the widget composer can create a widget directly on a chosen site, and federated event details open cleanly. Plus first-screen rendering and stability hardening for a smooth load. No manual steps - the in-product Update System pulls and applies automatically.",
+  "release_notes": "v3.0.61 - Update channels, clearer status, and camera fixes. New: choose your update channel (Stable or Early Access) from the Update screen. The AI Worker and connection statuses now say what they mean (Connected, Not connected, Auth failed) instead of a generic error or degraded, and every failure explains itself. Camera improvements: passwords with special characters like @ now work, and Vivotek and Milesight cameras are recognized out of the box. Plus RTMP push cameras, tree multi-select, and Kubernetes-managed update awareness. No manual steps - the in-product Update System pulls and applies automatically.",
   "authorized": false
 }
