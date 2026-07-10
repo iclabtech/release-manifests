@@ -1,29 +1,29 @@
 {
-  "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1/iclab2). NOT public. Federation 2.0 micro-sprint.",
+  "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1). NOT public. v3.0.62 The Umbilical - proving updater fixes before public.",
   "manifest_version": 2,
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.54",
+  "version": "3.0.62",
   "channel": "dev",
-  "released_at": "2026-06-27T00:00:00Z",
+  "released_at": "2026-07-10T07:30:16Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.53",
+  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.62",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.53",
+      "files": "ghcr.io/identifycapacity/iclab-platform:3.0.62",
       "install_target": "docker://iclab-platform"
     }
   ],
   "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.53 INTERNAL fix-release - federation boot resilience. A bed recreate or upgrade no longer risks wiping an edge's federated identity: identity is preserved on transient disconnects, an edge never regenerates the central certificate authority, and a retired node's terminal status is held. Internal test-bed channel only; customers remain on stable 3.0.46.",
+  "release_notes": "v3.0.62 INTERNAL - updater reliability: .env permission fix (BUG-09), failed-update fail-safe (BUG-01), GPU stats on k3s/Linux, ONVIF credential placeholders. Internal test-bed channel only; proving before public.",
   "image": "ghcr.io/identifycapacity/iclab-platform:3.0.54",
   "changelog": "v3.0.54 INTERNAL - Fleet Manager node version column (Manage tab); migration cascade-safe fix."
 }
