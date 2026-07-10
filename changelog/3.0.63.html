@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ICLab v3.0.63 — The Umbilical</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}code{background:#f1f5f9;padding:1px 5px;border-radius:4px}</style></head>
+<body><h1>ICLab v3.0.63 — “The Umbilical”</h1>
+<p>Reliability release for the online updater (the channel that delivers every future update) plus setup fixes surfaced during a live customer install.</p>
+<h2>Online updater</h2>
+<ul><li>Failed updates no longer retry forever — a failed apply is quarantined, not re-armed.</li>
+<li>Update status now reports a single, consistent state; the app returns to the main page after a completed update.</li>
+<li>The updater can reliably read its configuration on every install (permission fix).</li>
+<li>The daemon now validates each update package against your host before applying it.</li></ul>
+<h2>Camera setup</h2>
+<ul><li>Add Camera now has separate Username / Password fields — passwords containing <code>@</code> (or <code>:</code>, <code>/</code>) work correctly.</li>
+<li>Update a camera’s credentials without retyping the whole stream URL.</li>
+<li>Add both the main and low-resolution stream URLs when adding a camera (no edit-after-add).</li>
+<li>ONVIF / camera credential fields no longer pre-fill example values.</li>
+<li>More reliable ONVIF discovery on slower agents.</li></ul>
+<h2>Monitoring</h2>
+<ul><li>GPU statistics now display correctly on Linux / Kubernetes deployments.</li></ul>
+</body></html>
