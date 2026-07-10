@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICLab Platform v3.0.62 — What's New</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#1a1a1a}h1{font-size:1.5rem}h2{font-size:1.1rem;margin-top:1.5rem;color:#0a5}code{background:#f4f4f4;padding:1px 5px;border-radius:3px}li{margin:.3rem 0}@media(prefers-color-scheme:dark){body{background:#111;color:#eee}code{background:#222}}</style></head>
+<body><h1>ICLab Platform v3.0.62 — "The Umbilical"</h1>
+<p><em>Reliability release for the in-product update system.</em></p>
+<h2>Critical — update reliability</h2>
+<ul>
+<li><b>Updates no longer fail on standard installs.</b> The updater could not read its own configuration on installs where the config file was owned by a different account than the updater runs as. Updates failed and retried indefinitely. Fixed — the platform grants the updater access at startup.</li>
+<li><b>A failed update now stops safely</b> instead of retrying the same broken package forever. The package is quarantined and the platform stays in a working state.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li>GPU statistics now show correctly on Kubernetes / Linux hosts that have a GPU.</li>
+<li>ONVIF camera add: username/password fields no longer show <code>admin</code> / dots that looked pre-filled.</li>
+</ul>
+<p style="color:#888;font-size:.9rem">No manual steps — the in-product Update System pulls and applies automatically.</p>
+</body></html>

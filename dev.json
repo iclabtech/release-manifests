@@ -9,7 +9,7 @@
   "released_at": "2026-07-10T07:30:16Z",
   "min_from_version": "3.0.0",
   "min_updater_version": "2.0.0",
-  "changelog_url": "https://github.com/IdentifyCapacity/ICLab/releases/tag/v3.0.62",
+  "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.62.html",
   "critical_security": false,
   "payload_refs": [],
   "components": [
