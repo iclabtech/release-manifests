@@ -22,5 +22,5 @@
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.64 - online updater reliability: the updater now handles its configuration variables more robustly, preventing a condition that could interrupt an update; after a completed update the app returns to the main dashboard automatically; on Kubernetes/clustered installations the update screen shows the correct updater state. Upgrading: re-run the installer once to refresh the updater component (it now does this automatically). Multi-arch amd64+arm64."
+    "release_notes": "v3.0.64 - online updater reliability: the updater now handles its configuration variables more robustly, preventing a condition that could interrupt an update; on Kubernetes/clustered installations the update screen shows the correct updater state. Upgrading: re-run the installer once to refresh the updater component (it now does this automatically). Multi-arch amd64+arm64."
 }
