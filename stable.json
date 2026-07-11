@@ -3,24 +3,24 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.63",
+    "version": "3.0.64",
     "channel": "stable",
-    "released_at": "2026-07-10T10:37:36Z",
+    "released_at": "2026-07-11T06:52:19Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.63.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.64.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.63",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.64",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.63 The Umbilical - online updater reliability (failed-update fail-safe, single status writer, retire dead update-probe, .env permission fix, daemon manifest validation) + GPU stats on Linux/Kubernetes, ONVIF credential placeholders, discovery wall-cap; camera setup: separated stream Username/Password (fixes '@' in passwords + credential rotation), Low-Resolution stream URL on Add. Multi-arch amd64+arm64."
+    "release_notes": "v3.0.64 - online updater reliability: the updater now handles its configuration variables more robustly, preventing a condition that could interrupt an update; after a completed update the app returns to the main dashboard automatically; on Kubernetes/clustered installations the update screen shows the correct updater state. Upgrading: re-run the installer once to refresh the updater component (it now does this automatically). Multi-arch amd64+arm64."
 }
