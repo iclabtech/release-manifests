@@ -1,29 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed auto-update only (z400/r310/minim1). NOT public. v3.0.63 The Umbilical - proving updater fixes before public stable.",
+    "_note": "dev channel - INTERNAL test-bed auto-update only (r310/minim1). NOT public. v3.0.66 - proving the online-update reliability fix + camera-discovery timeout handling before public stable (stable=3.0.64). Index digest sha256:4ff744de14b680101220de35479219a7abade47590cf9af50ba8bcdbd4db8554 (linux/amd64 + linux/arm64).",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.63",
+    "version": "3.0.66",
     "channel": "dev",
-    "released_at": "2026-07-10T10:24:10Z",
+    "released_at": "2026-07-13T12:52:41Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.63.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.66.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.63",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.66",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.63 INTERNAL - The Umbilical: updater reliability (BUG-01 fail-safe, BUG-02 single status writer, BUG-03 dead-probe retire, BUG-09 .env permission, BUG-11 daemon manifest-validate), GPU stats on k3s/Linux (BUG-06), ONVIF placeholders (BUG-04), discovery wall-cap (BUG-05), RTSP @-password encoding, separated stream credentials, Low-Res URL field. Internal test-bed channel only; proving before public.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.63",
-    "changelog": "v3.0.63 INTERNAL - The Umbilical: updater fixes + customer-caught setup issues (RTSP @-password, separated credentials, low-res stream, discovery)."
+    "release_notes": "v3.0.66 INTERNAL - Reliability update. Fixes an issue where an online update could stall and leave the system on the previous version; online updates now complete reliably. Improves camera discovery so scan timeouts are handled safely and discovery returns results consistently. No configuration changes required; does not modify the database. Internal test-bed channel only; proving before public.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.66",
+    "changelog": "v3.0.66 INTERNAL - reliability: online-update apply completes reliably + camera discovery timeout handling."
 }
