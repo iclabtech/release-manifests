@@ -1,29 +1,24 @@
 {
-    "_note": "dev channel - INTERNAL test-bed auto-update only (r310/minim1). NOT public. v3.0.66 - proving the online-update reliability fix + camera-discovery timeout handling before public stable (stable=3.0.64). Index digest sha256:4ff744de14b680101220de35479219a7abade47590cf9af50ba8bcdbd4db8554 (linux/amd64 + linux/arm64).",
+    "_note": "dev channel - INTERNAL test-bed auto-update only (r310/minim1). NOT public. v3.0.67 - after a successful update the status reads clean + shows the correct new version (fixes UPDATE-STATUS-STALE + version-display). Proving before public stable (stable=3.0.64). Index digest sha256:e585ae24de1e33c25289581890619a57781d15420651b42bcaaadc21eae6c538 (linux/amd64 + linux/arm64).",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.66",
+    "version": "3.0.67",
     "channel": "dev",
-    "released_at": "2026-07-13T12:52:41Z",
+    "released_at": "2026-07-13T14:36:30Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.66.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.67.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
-        {
-            "name": "iclab-platform",
-            "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.66",
-            "install_target": "docker://iclab-platform"
-        }
+        { "name": "iclab-platform", "service": null, "files": "ghcr.io/identifycapacity/iclab-platform:3.0.67", "install_target": "docker://iclab-platform" }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.66 INTERNAL - Reliability update. Fixes an issue where an online update could stall and leave the system on the previous version; online updates now complete reliably. Improves camera discovery so scan timeouts are handled safely and discovery returns results consistently. No configuration changes required; does not modify the database. Internal test-bed channel only; proving before public.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.66",
-    "changelog": "v3.0.66 INTERNAL - reliability: online-update apply completes reliably + camera discovery timeout handling."
+    "release_notes": "v3.0.67 INTERNAL - Reliability follow-up to 3.0.66. After an update completes successfully, the system now shows a clean result and the correct new version; previously a prior failed attempt could leave a stale needs-attention message and the old version showing even after the new update applied. No configuration changes; does not modify the database. Internal test-bed channel only.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.67",
+    "changelog": "v3.0.67 INTERNAL - clean status + correct version after a successful update."
 }

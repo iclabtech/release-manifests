@@ -1,0 +1,24 @@
+<!doctype html>
+<!--
+  dev-channel (INTERNAL) changelog. Milo [airm4] S95, 2026-07-14.
+  Image: ghcr.io/identifycapacity/iclab-platform:3.0.67 · index digest sha256:e585ae24de1e33c25289581890619a57781d15420651b42bcaaadc21eae6c538 (linux/amd64 + linux/arm64).
+  Patch on v3.0.66: after a successful update the status now reads clean + shows the correct new version. dev channel only, proving before public stable.
+-->
+<title>ICLab v3.0.67</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
+h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+</style>
+<h1>ICLab v3.0.67</h1>
+<p>A small reliability follow-up to 3.0.66. It corrects how the system reports the result of an update.</p>
+<h2>Clear status after a successful update</h2>
+<ul>
+  <li>After an update completes successfully, the system now shows a clean result and the correct new version.
+      Previously, if a prior update attempt had failed, the interface could still show a stale "needs attention"
+      message and the old version even though the new update had applied correctly.</li>
+</ul>
+<h2>Upgrading</h2>
+<ul>
+  <li>Standard in-app or installer upgrade. No configuration changes are required, and this update does not
+      modify the database.</li>
+</ul>
