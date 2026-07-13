@@ -1,0 +1,91 @@
+<!doctype html>
+<!--
+  DRAFT — NOT PUBLISHED. Staged by Milo [airm4] S95, 2026-07-13. Op steer carried from 3.0.64: "less drama" — plain, matter-of-fact.
+  Target (op-auth only, D88): IdentifyCapacity/release-manifests → changelog/3.0.65.html
+  Image: ghcr.io/identifycapacity/iclab-platform:3.0.65 · index digest sha256:30f99604b557572d4025246aef458831bec37576f3d191c23f8849f95ae0e9c9 (linux/amd64 + linux/arm64) · channel stable.
+  Claims traced to :3.0.65 (build 0b5f212): WS1 self-updating updater (F-Z1 self-pin + socket-proxy + verify-by-health + rollback) · WS2 NX Witness camera migration (import + clear-from-NX + audit) · dedicated-txn schema hardening (D215 near-miss fix).
+  Source: iclab/CHANGELOG_v3.0.65.md. New this release: explicit per-release deployment recommendation (k8s NOT recommended — NX-Connector k8s wiring gap). Honesty retained: F-Z1 pre-A2-layout caveat kept; installer path named as the workaround.
+-->
+<title>ICLab v3.0.65</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
+h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.notice{border-left:4px solid #64748b;background:#f8fafc;padding:12px 16px;margin:20px 0;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{border:1px solid #e2e8f0;padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc}
+.rec-yes{color:#166534;font-weight:600}
+.rec-no{color:#9a3412;font-weight:600}
+</style>
+
+<h1>ICLab v3.0.65 &mdash; "Self-Sufficient"</h1>
+<p>This release lets ICLab update its own updater, and adds a guided migration for cameras from an NX&nbsp;Witness server.</p>
+
+<div class="notice">
+<p><strong>Read the deployment recommendation below before upgrading.</strong>
+Starting with this release, every ICLab version carries an explicit recommendation for each environment.
+Linux and Windows Docker installations are recommended to upgrade. Kubernetes installations that use the
+NX&nbsp;Connector should wait for a follow-up release.</p>
+</div>
+
+<h2>Self-updating updater</h2>
+<ul>
+  <li>ICLab now updates its own update component. Previously the updater could not roll itself forward and, on
+      some setups, could revert after a routine restart. It now carries itself onto the new version automatically.</li>
+  <li>The updater is recreated through a least-privilege, filtered channel, and the new updater is checked for
+      health before the change is committed &mdash; a failed update rolls back automatically and never leaves you
+      without a working updater.</li>
+  <li>The version is self-corrected on every start, so a restart can no longer send the updater backward.</li>
+</ul>
+
+<h2>NX Witness camera migration</h2>
+<ul>
+  <li>Move cameras from an NX&nbsp;Witness server into ICLab from a single screen. Imported cameras become native
+      ICLab cameras &mdash; live view, recording, and analytics &mdash; while still present in NX.</li>
+  <li>Once the ICLab cameras are healthy, you can clear the originals from the NX&nbsp;Witness server on the same
+      screen. A required acknowledgement makes the consequence explicit: clearing removes the device from NX, and
+      NX's earlier recorded footage is no longer viewable through NX unless it was exported first. ICLab does not
+      import the NX archive.</li>
+  <li>Every import, migrate, and clear action is written to the Connection Log, labelled by system, for a complete
+      audit trail.</li>
+</ul>
+
+<h2>Under the hood</h2>
+<ul>
+  <li>The new camera and audit columns are added in a dedicated database step during upgrade, so an existing-database
+      upgrade cannot silently skip a column. This closes an intermittent condition that could otherwise cause
+      connector or camera errors after some upgrades.</li>
+  <li>Improvements to on-network camera discovery reliability on macOS.</li>
+</ul>
+
+<h2>Deployment recommendation</h2>
+<table>
+  <tr><th>Environment</th><th>Recommendation</th></tr>
+  <tr>
+    <td><strong>Linux + Docker</strong></td>
+    <td><span class="rec-yes">Recommended.</span> Fully validated end-to-end, including NX migration on real
+        hardware and the self-update. Standard install/upgrade path.</td>
+  </tr>
+  <tr>
+    <td><strong>Windows + Docker</strong></td>
+    <td><span class="rec-yes">Recommended.</span> Same container image and Docker path as Linux.</td>
+  </tr>
+  <tr>
+    <td><strong>Kubernetes</strong></td>
+    <td><span class="rec-no">Not recommended for this version.</span> The ICLab platform itself runs stable on
+        Kubernetes, but the NX&nbsp;Witness Connector does not yet wire correctly there (it configures but does not
+        enumerate cameras). If you run ICLab on Kubernetes and need the NX&nbsp;Connector, hold on this version;
+        a Kubernetes-parity fix is on the roadmap. If you do not use the NX&nbsp;Connector, the platform remains stable.</td>
+  </tr>
+</table>
+
+<h2>Upgrading &amp; installation</h2>
+<ul>
+  <li>Standard in-app or installer upgrade from v3.0.64 (or earlier). The updater self-updates as part of the
+      upgrade &mdash; no manual step.</li>
+  <li>On a bed that was upgraded in-app from a version older than v3.0.64, the self-update version-pin may not
+      activate until the bed is brought to the current install layout. Re-running the installer package once brings
+      it fully up to date:
+      <code>sudo ./install.sh</code> &nbsp;(safe on a running system; your data and configuration are preserved).</li>
+</ul>
