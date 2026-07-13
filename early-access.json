@@ -4,25 +4,25 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.65",
+    "version": "3.0.64",
     "channel": "early-access",
-    "released_at": "2026-07-13T08:51:12Z",
+    "released_at": "2026-07-11T06:52:19Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.65.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.64.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.65",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.64",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.65 \"Self-Sufficient\" - the updater now updates itself: one-click updates carry the update component forward automatically, health-checked with automatic rollback, so an update never leaves you without a working updater. New: migrate cameras from an NX Witness server into ICLab end-to-end from one screen - import them as native ICLab cameras, then optionally clear the originals from NX, with a full audit trail. Deployment note: recommended for Linux and Windows Docker; if you run on Kubernetes and use the NX Connector, wait for an upcoming parity fix (the platform itself runs stable on Kubernetes). Upgrading is automatic - no manual steps. Multi-arch amd64+arm64.",
+    "release_notes": "v3.0.64 - online updater reliability: the updater now handles its configuration variables more robustly, preventing a condition that could interrupt an update; on Kubernetes/clustered installations the update screen shows the correct updater state. Upgrading: re-run the installer once to refresh the updater component (it now does this automatically). Multi-arch amd64+arm64.",
     "authorized": false
 }
