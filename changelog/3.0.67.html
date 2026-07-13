@@ -1,24 +1,70 @@
 <!doctype html>
 <!--
-  dev-channel (INTERNAL) changelog. Milo [airm4] S95, 2026-07-14.
+  PUBLIC stable changelog. Milo [airm4] S95, 2026-07-14.
   Image: ghcr.io/identifycapacity/iclab-platform:3.0.67 · index digest sha256:e585ae24de1e33c25289581890619a57781d15420651b42bcaaadc21eae6c538 (linux/amd64 + linux/arm64).
-  Patch on v3.0.66: after a successful update the status now reads clean + shows the correct new version. dev channel only, proving before public stable.
+  Public jump 3.0.64 -> 3.0.67 (3.0.65/66 were internal). Self-update wording SCOPED per-platform (op-ratified 2026-07-14): Windows/proxy self-updates; Linux updater rolls with the installer. Recommend existing customers upgrade via the installer (delivers the fixed updater).
 -->
 <title>ICLab v3.0.67</title>
 <style>
 body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
 h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.notice{border-left:4px solid #64748b;background:#f8fafc;padding:12px 16px;margin:20px 0;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{border:1px solid #e2e8f0;padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc}
+.rec-yes{color:#166534;font-weight:600}.rec-no{color:#9a3412;font-weight:600}
 </style>
+
 <h1>ICLab v3.0.67</h1>
-<p>A small reliability follow-up to 3.0.66. It corrects how the system reports the result of an update.</p>
-<h2>Clear status after a successful update</h2>
+<p>A reliability release. Online updates now complete cleanly and report the correct result and version, camera discovery is more consistent, and cameras can be migrated from an NX&nbsp;Witness server. This is the recommended upgrade from v3.0.64.</p>
+
+<div class="notice">
+<p><strong>Recommended upgrade path: re-run the installer.</strong> This release includes a fix in the update
+component itself. To receive it reliably, upgrade by re-running the installer package (it updates both the
+platform and the update component together). Your data, configuration, and recordings are preserved.</p>
+</div>
+
+<h2>Reliable, honest online updates</h2>
 <ul>
-  <li>After an update completes successfully, the system now shows a clean result and the correct new version.
-      Previously, if a prior update attempt had failed, the interface could still show a stale "needs attention"
-      message and the old version even though the new update had applied correctly.</li>
+  <li>An online update that succeeds now reports success correctly. A previous issue could leave the interface
+      showing "needs attention / update did not apply" and the old version number even though the update had
+      applied — that is fixed; the result and the new version now display accurately.</li>
+  <li>The update component now applies updates on the correct target version reliably, closing a case where an
+      update could stall and return to the previous version.</li>
 </ul>
+
+<h2>Camera discovery</h2>
+<ul>
+  <li>On-network camera discovery handles scan timeouts safely, so a search returns results consistently
+      instead of occasionally coming back empty.</li>
+</ul>
+
+<h2>NX Witness camera migration</h2>
+<ul>
+  <li>Move cameras from an NX&nbsp;Witness server into ICLab from a single screen — imported cameras become
+      native ICLab cameras (live view, recording, analytics). Once healthy, you can clear the originals from NX
+      on the same screen, with a required acknowledgement and a full audit trail in the Connection Log.</li>
+</ul>
+
+<h2>Keeping the update component current — by platform</h2>
+<ul>
+  <li><strong>Windows:</strong> the update component keeps itself current automatically as part of an update.</li>
+  <li><strong>Linux:</strong> the update component is rolled forward by the <strong>installer</strong> on upgrade
+      (re-run the installer package). Automatic self-advance on Linux is on the roadmap; until then, the installer
+      is the delivery path — which is why re-running it is the recommended upgrade for this release.</li>
+</ul>
+
+<h2>Deployment recommendation</h2>
+<table>
+  <tr><th>Environment</th><th>Recommendation</th></tr>
+  <tr><td><strong>Linux + Docker</strong></td><td><span class="rec-yes">Recommended.</span> Upgrade by re-running the installer.</td></tr>
+  <tr><td><strong>Windows + Docker</strong></td><td><span class="rec-yes">Recommended.</span> Same container image and Docker path.</td></tr>
+  <tr><td><strong>Kubernetes</strong></td><td><span class="rec-no">Not recommended for this version.</span> The platform runs on Kubernetes, but the NX&nbsp;Witness Connector does not yet enumerate cameras there. If you do not use the NX&nbsp;Connector, the platform remains stable; a Kubernetes-parity fix is on the roadmap.</td></tr>
+</table>
+
 <h2>Upgrading</h2>
 <ul>
-  <li>Standard in-app or installer upgrade. No configuration changes are required, and this update does not
-      modify the database.</li>
+  <li>Re-run the installer package (<code>sudo ./install.sh</code> on Linux) over the existing install — data,
+      configuration, and recordings are preserved, and the update component is rolled forward as part of the run.</li>
 </ul>

@@ -4,25 +4,25 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.64",
+    "version": "3.0.67",
     "channel": "early-access",
-    "released_at": "2026-07-11T06:52:19Z",
+    "released_at": "2026-07-13T15:16:00Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.64.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.67.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.64",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.67",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.64 - online updater reliability: the updater now handles its configuration variables more robustly, preventing a condition that could interrupt an update; on Kubernetes/clustered installations the update screen shows the correct updater state. Upgrading: re-run the installer once to refresh the updater component (it now does this automatically). Multi-arch amd64+arm64.",
+    "release_notes": "v3.0.67 - a reliability release (recommended upgrade from 3.0.64). Online updates now complete cleanly and report the correct result and version: a successful update no longer leaves a stale needs-attention message or shows the old version number. Camera discovery handles scan timeouts safely so a search returns results consistently. Cameras can be migrated from an NX Witness server into ICLab from a single screen. No configuration changes; does not modify the database. Recommended upgrade path: re-run the installer package (it rolls the update component forward together with the platform). Multi-arch amd64+arm64 (index sha256:e585ae24).",
     "authorized": false
 }
