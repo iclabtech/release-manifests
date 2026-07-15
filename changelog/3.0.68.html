@@ -1,0 +1,77 @@
+<!doctype html>
+<!--
+  PUBLIC stable changelog. Rex [airm4] S97, 2026-07-15.
+  Image: ghcr.io/identifycapacity/iclab-platform:3.0.68 - index digest sha256:c05bde7863daf740e220e91216c6d25622f6330568e84f14c57bb7e388a716f0 (linux/amd64 + linux/arm64).
+  Upgrade 3.0.67 -> 3.0.68. Guardian: camera-identity profiling, single-profiler on add, connection-log observability, reboot-camera, recording watchdog, NX-scope consistency. Adds camera information columns to the database (additive, reversible). Recommend existing customers upgrade via the installer.
+-->
+<title>ICLab v3.0.68</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
+h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.notice{border-left:4px solid #64748b;background:#f8fafc;padding:12px 16px;margin:20px 0;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{border:1px solid #e2e8f0;padding:8px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc}
+.rec-yes{color:#166534;font-weight:600}.rec-no{color:#9a3412;font-weight:600}
+</style>
+
+<h1>ICLab v3.0.68 &mdash; Guardian</h1>
+<p>ICLab now understands every camera it manages. Each camera is automatically profiled for identity, capabilities, and health, and the interface shows an administrator exactly what the platform knows. This is the recommended upgrade from v3.0.67.</p>
+
+<div class="notice">
+<p><strong>Recommended upgrade path: re-run the installer.</strong> Upgrade by re-running the installer package
+(it updates both the platform and the update component together). Your data, configuration, and recordings are
+preserved. This release adds camera information fields to the database; the change is additive and reversible,
+and no action is required.</p>
+</div>
+
+<h2>Camera identity profiling</h2>
+<ul>
+  <li>Every camera is now profiled for <strong>model, firmware version, and manufacture year</strong>, shown as
+      sortable columns in the Performance Matrix. Values that a camera does not report are left blank rather than
+      guessed, so you can tell at a glance whether ICLab is managing the device you expect.</li>
+  <li>Profiling runs within seconds of a camera being added by any method &mdash; manually, by network scan, by
+      ONVIF, or by migration from an NX&nbsp;Witness server &mdash; instead of waiting for a periodic refresh.</li>
+</ul>
+
+<h2>Connection Log &mdash; per-camera network visibility</h2>
+<ul>
+  <li>A comprehensive Connection Log records what each camera is doing on the network, including the health of
+      its video and analytics streams, so a dropped or recovered stream is visible in the product with a clear
+      reason rather than hidden.</li>
+</ul>
+
+<h2>Reboot a camera from the interface</h2>
+<ul>
+  <li>Administrators can reboot a camera directly from its right-click menu (on the camera card and in the Service
+      Tree). The action is recorded with the administrator who performed it.</li>
+</ul>
+
+<h2>Recording watchdog</h2>
+<ul>
+  <li>ICLab now watches that cameras set to record are actually recording. If a recording stalls, it attempts an
+      automatic recovery first, and if that does not restore recording it alerts the administrator with a message
+      and a one-click reboot action. Every step is written to the Connection Log.</li>
+</ul>
+
+<h2>Fixes</h2>
+<ul>
+  <li>Cameras migrated from an NX&nbsp;Witness server no longer appear twice, and license counts and the trigger
+      picker are now consistent for NX cameras.</li>
+  <li>The federated Performance Matrix shows full per-camera columns for each node.</li>
+</ul>
+
+<h2>Deployment recommendation</h2>
+<table>
+  <tr><th>Environment</th><th>Recommendation</th></tr>
+  <tr><td><strong>Linux + Docker</strong></td><td><span class="rec-yes">Recommended.</span> Upgrade by re-running the installer.</td></tr>
+  <tr><td><strong>Windows + Docker</strong></td><td><span class="rec-yes">Recommended.</span> Same container image and Docker path.</td></tr>
+  <tr><td><strong>Kubernetes</strong></td><td><span class="rec-no">Not recommended for this version.</span> The platform runs on Kubernetes, but the NX&nbsp;Witness Connector does not yet enumerate cameras there. If you do not use the NX&nbsp;Connector, the platform remains stable; a Kubernetes-parity fix is on the roadmap.</td></tr>
+</table>
+
+<h2>Upgrading</h2>
+<ul>
+  <li>Re-run the installer package (<code>sudo ./install.sh</code> on Linux) over the existing install &mdash; data,
+      configuration, and recordings are preserved, and the update component is rolled forward as part of the run.</li>
+</ul>
