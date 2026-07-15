@@ -1,24 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed auto-update only (r310/minim1). NOT public. v3.0.68 Guardian - camera-identity profiling, single-profiler on add, connection-log observability, reboot-camera, recording watchdog, NX-scope consistency. Adds camera info columns (additive, reversible). Index digest sha256:c05bde7863daf740e220e91216c6d25622f6330568e84f14c57bb7e388a716f0 (linux/amd64 + linux/arm64).",
+    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). NOT public-distinct; mirrors stable. v3.0.69 RBAC-unify. Index sha256:62aa37d7319ce746af37c47593caf66fe126a889e465b1a39d5aa0aaeb41c357.",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.68",
+    "version": "3.0.69",
     "channel": "dev",
-    "released_at": "2026-07-15T14:21:49Z",
+    "released_at": "2026-07-15T16:43:12Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.68.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.69.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
-        { "name": "iclab-platform", "service": null, "files": "ghcr.io/identifycapacity/iclab-platform:3.0.68", "install_target": "docker://iclab-platform" }
+        {
+            "name": "iclab-platform",
+            "service": null,
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.69",
+            "install_target": "docker://iclab-platform"
+        }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.68 Guardian INTERNAL - ICLab now profiles every camera it manages: model, firmware, and manufacture year are read automatically and shown as Performance Matrix columns, and profiling runs within seconds of a camera being added by any method. A comprehensive Connection Log gives per-camera video and analytics stream health. Administrators can reboot a camera from its menu (recorded), and a recording watchdog detects a stalled recording, tries an automatic recovery, and alerts if it cannot recover. Cameras migrated from NX Witness no longer appear twice and license counts are consistent. Adds camera information fields to the database; additive and reversible, no action required. Internal test-bed channel only.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.68",
-    "changelog": "v3.0.68 Guardian INTERNAL - camera-identity profiling + connection-log + reboot + recording watchdog + NX-scope consistency."
+    "release_notes": "v3.0.69 RBAC-unify INTERNAL - RBAC role (tier) is the single source for admin access + display; revocation sticks across restart. No DB change. Internal test-bed channel.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.69",
+    "changelog": "v3.0.69 RBAC-unify - RBAC role is the single source for admin access + display."
 }

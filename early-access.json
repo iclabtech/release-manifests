@@ -4,25 +4,25 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.68",
+    "version": "3.0.69",
     "channel": "early-access",
-    "released_at": "2026-07-15T14:21:49Z",
+    "released_at": "2026-07-15T16:43:12Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.68.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.69.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.68",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.69",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.68 \"Guardian\" - ICLab now understands every camera it manages. New: each camera is automatically profiled for model, firmware version, and manufacture year, shown as columns in the Performance Matrix, and profiling runs within seconds of a camera being added by any method (manual, scan, ONVIF, or NX Witness migration). A comprehensive Connection Log gives per-camera visibility of video and analytics stream health. Administrators can reboot a camera from its menu, recorded with the administrator who performed it. A recording watchdog detects a stalled recording, attempts an automatic recovery, and alerts the administrator if it cannot recover. Fixed: cameras migrated from NX Witness no longer appear twice, and license counts and the trigger picker are consistent. This release adds camera information fields to the database; the change is additive and reversible and requires no action. Recommended upgrade path: re-run the installer package (it rolls the update component forward together with the platform). Multi-arch amd64+arm64 (index sha256:c05bde78).",
+    "release_notes": "v3.0.69 RBAC-unify - user administration is governed consistently by the RBAC role throughout ICLab: granting a user Owner or Manager gives them administrator access everywhere (interface and server), and the user list shows each person RBAC role as the single source of truth. Revoking an admin role takes effect immediately and stays revoked across restart. No configuration or database changes; existing administrators are preserved. Recommended upgrade path: re-run the installer package or apply the online update. Multi-arch amd64+arm64 (index sha256:62aa37d7).",
     "authorized": false
 }

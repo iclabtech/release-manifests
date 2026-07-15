@@ -1,0 +1,46 @@
+<!doctype html>
+<!--
+  PUBLIC stable changelog. Rex [airm4] S97, 2026-07-15.
+  Image: ghcr.io/identifycapacity/iclab-platform:3.0.69 - index digest sha256:62aa37d7319ce746af37c47593caf66fe126a889e465b1a39d5aa0aaeb41c357 (linux/amd64 + linux/arm64).
+  Upgrade 3.0.68 -> 3.0.69. RBAC-unify: user administration is governed consistently by the RBAC role (tier). No database change. Internal-proven on both arches (r310 amd64 + minim1 arm64) before promote.
+-->
+<title>ICLab v3.0.69</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
+h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.notice{border-left:4px solid #64748b;background:#f8fafc;padding:12px 16px;margin:20px 0;border-radius:4px}
+</style>
+
+<h1>ICLab v3.0.69</h1>
+<p>A user-administration consistency release. Access is now governed by a single, clear rule everywhere in ICLab &mdash; the user role. This is the recommended upgrade from v3.0.68.</p>
+
+<div class="notice">
+<p><strong>Recommended upgrade path: re-run the installer</strong> (or apply the online update). Your data,
+configuration, and recordings are preserved. This release changes no database structure.</p>
+</div>
+
+<h2>Consistent role-based administration</h2>
+<ul>
+  <li>User access is now governed by the RBAC <strong>role</strong> throughout the product. Granting a user
+      <strong>Owner</strong> or <strong>Manager</strong> gives them administrator access consistently &mdash;
+      both in the interface (the admin menus appear) and on the server (admin actions are allowed). Previously a
+      role granted in the Users &amp; Groups matrix did not always translate into the admin abilities it implies.</li>
+  <li>The user list now shows each person&rsquo;s <strong>RBAC role</strong> (Owner / Manager / Operator / Viewer)
+      as the single source of truth, instead of an older separate label.</li>
+  <li>Revoking a user&rsquo;s admin role now takes effect immediately and stays revoked &mdash; it is not
+      re-applied on restart.</li>
+</ul>
+
+<h2>Notes</h2>
+<ul>
+  <li>No configuration or database changes; upgrade preserves all existing administrators.</li>
+  <li>Owner and Manager are the administrator roles; Operator and Viewer are not. Roles are managed in
+      Users &amp; Groups.</li>
+</ul>
+
+<h2>Upgrading</h2>
+<ul>
+  <li>Re-run the installer package over the existing install, or apply the online update. Data, configuration,
+      and recordings are preserved.</li>
+</ul>
