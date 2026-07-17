@@ -3,24 +3,24 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.69",
+    "version": "3.0.70",
     "channel": "stable",
-    "released_at": "2026-07-15T16:43:12Z",
+    "released_at": "2026-07-17T18:15:00Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.69.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.70.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.69",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.70",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.69 RBAC-unify - user administration is governed consistently by the RBAC role throughout ICLab: granting a user Owner or Manager gives them administrator access everywhere (interface and server), and the user list shows each person RBAC role as the single source of truth. Revoking an admin role takes effect immediately and stays revoked across restart. No configuration or database changes; existing administrators are preserved. Recommended upgrade path: re-run the installer package or apply the online update. Multi-arch amd64+arm64 (index sha256:62aa37d7)."
+    "release_notes": "v3.0.70 SEE EVERYTHING - VCA 2.0: ICLab now profiles and commissions camera analytics automatically, brand-agnostic. Add a camera and Guardian resolves its brand, model and firmware, detects on-camera VCA, reads which rule geometries the camera supports (Area, Line, Region, RoI), and shows object classes only from real evidence. Draw a line-crossing rule in the geometry editor and ICLab writes it to the camera and reads it back to confirm. Live streaming and Performance Matrix across the profiled fleet. No database structure change; existing cameras and recordings are preserved. Recommended upgrade path: re-run the installer package or apply the online update. Multi-arch amd64+arm64 (index sha256:3848803d)."
 }

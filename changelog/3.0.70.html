@@ -1,0 +1,42 @@
+<!doctype html>
+<!--
+  PUBLIC stable changelog. Saul [airm4] S98, 2026-07-17.
+  Image: ghcr.io/identifycapacity/iclab-platform:3.0.70 - index digest sha256:3848803d2dd09d9161d28e3bf790511f91ea607587cc8311d63366fcdeb70c46 (linux/amd64 + linux/arm64).
+  Upgrade 3.0.69 -> 3.0.70. VCA 2.0: brand-agnostic camera profiling & commissioning. No database change. Proven on 3 test beds across amd64 + arm64 before promote.
+-->
+<title>ICLab v3.0.70</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.55;color:#1e293b}
+h1{color:#0f172a}h2{margin-top:1.6em;color:#334155}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.notice{border-left:4px solid #64748b;background:#f8fafc;padding:12px 16px;margin:20px 0;border-radius:4px}
+</style>
+
+<h1>ICLab v3.0.70 &mdash; See Everything</h1>
+<p>ICLab now understands your cameras&rsquo; analytics automatically, whatever the brand. This is the recommended upgrade from v3.0.69.</p>
+
+<div class="notice">
+<p><strong>Recommended upgrade path: re-run the installer</strong> (or apply the online update). Your data,
+configuration, and recordings are preserved. This release changes no database structure.</p>
+</div>
+
+<h2>VCA 2.0 &mdash; brand-agnostic profiling &amp; commissioning</h2>
+<ul>
+  <li><strong>Guardian auto-profile.</strong> Add a camera and ICLab resolves its brand, model, firmware and
+      year on its own &mdash; straight into the Performance Matrix. No manual entry.</li>
+  <li><strong>On-camera VCA commissioning.</strong> When a camera runs its analytics on-device, ICLab detects
+      it, connects, and lights the VCA badge &mdash; the platform is reading the camera&rsquo;s own analytics.</li>
+  <li><strong>Geometry-capability detection.</strong> ICLab reads which rule geometries a camera supports
+      &mdash; Area, Line, Region, RoI &mdash; and shows them per camera, so you only draw what the device can do.</li>
+  <li><strong>Evidence-based object classes.</strong> Object classes (Person, Vehicle, &hellip;) are shown only
+      when the camera has actually produced that evidence &mdash; never inferred from brand alone.</li>
+  <li><strong>Geometry editor with line-crossing rules.</strong> Draw a line-crossing rule and ICLab writes it
+      to the camera, then reads it back to confirm it landed.</li>
+  <li><strong>Live streaming and Performance Matrix</strong> across the profiled fleet.</li>
+</ul>
+
+<h2>Platform</h2>
+<ul>
+  <li>Multi-architecture image (Intel/AMD <code>amd64</code> and ARM <code>arm64</code>), native per architecture.</li>
+  <li>Additive, reversible schema update &mdash; no destructive migration.</li>
+</ul>
