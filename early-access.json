@@ -4,25 +4,25 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.70",
+    "version": "3.0.71",
     "channel": "early-access",
-    "released_at": "2026-07-17T18:15:00Z",
+    "released_at": "2026-07-17T19:08:12Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.70.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.71.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.70",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.70 SEE EVERYTHING - VCA 2.0: ICLab now profiles and commissions camera analytics automatically, brand-agnostic. Add a camera and Guardian resolves its brand, model and firmware, detects on-camera VCA, reads which rule geometries the camera supports (Area, Line, Region, RoI), and shows object classes only from real evidence. Draw a line-crossing rule in the geometry editor and ICLab writes it to the camera and reads it back to confirm. Live streaming and Performance Matrix across the profiled fleet. No database structure change; existing cameras and recordings are preserved. Recommended upgrade path: re-run the installer package or apply the online update. Multi-arch amd64+arm64 (index sha256:3848803d).",
+    "release_notes": "v3.0.71 ALL-CAMERAS FIX (for v3.0.70): ICLab now profiles and commissions geometry on ANY camera by mechanism - ONVIF or ISAPI - never a brand table. Fixes: ONVIF cameras with no granular Rules interface (Milesight and similar) can now have line/area geometry written and confirmed via the VideoAnalytics configuration path; ONVIF rule direction is now actually written and read back instead of silently dropped; Hikvision intrusion (field) geometry writes now succeed and a commissioned rule is correctly enabled so it fires; importing a camera's existing geometry no longer errors. No database structure change; existing cameras and recordings are preserved. Multi-arch amd64+arm64 (index sha256:cdccfa16). Recommended upgrade: re-run the installer package or apply the online update.",
     "authorized": false
 }

@@ -1,29 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). NOT public-distinct; mirrors stable. v3.0.70 SEE EVERYTHING (VCA 2.0). Index sha256:3848803d2dd09d9161d28e3bf790511f91ea607587cc8311d63366fcdeb70c46.",
+    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). NOT public-distinct; mirrors stable. v3.0.71 ALL-CAMERAS FIX. Index index sha256:cdccfa16.",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.70",
+    "version": "3.0.71",
     "channel": "dev",
-    "released_at": "2026-07-17T18:15:00Z",
+    "released_at": "2026-07-17T19:08:12Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.70.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.71.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.70",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.70 SEE EVERYTHING INTERNAL - VCA 2.0: brand-agnostic Guardian auto-profile + on-camera VCA commission + geometry-capability detection + evidence-based object classes + line-cross geometry write-back. No DB change. Internal test-bed channel.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.70",
-    "changelog": "v3.0.70 SEE EVERYTHING - VCA 2.0 brand-agnostic camera profiling & commissioning."
+    "release_notes": "v3.0.71 ALL-CAMERAS FIX INTERNAL - camera-agnostic ONVIF geometry (Rules+VAC interface-routed, Milesight & VAC-only cams) + ONVIF direction write + ISAPI intrusion-write/enable + import-async. No DB change. Internal test-bed channel.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
+    "changelog": "v3.0.71 ALL-CAMERAS FIX - camera-agnostic ONVIF/ISAPI geometry commissioning fixes for v3.0.70."
 }

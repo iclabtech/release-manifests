@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ICLab v3.0.71</title></head><body>
+<h1>ICLab Platform v3.0.71 — ALL-CAMERAS FIX</h1>
+<p><em>Fix release for v3.0.70. Image-only, no database change. Multi-arch amd64+arm64 (index sha256:cdccfa16).</em></p>
+<ul>
+<li><b>Camera-agnostic ONVIF geometry:</b> cameras with no granular Rules interface (Milesight and similar) can now have line/area geometry written and confirmed via the VideoAnalytics configuration path. Routing is by observed capability — never a brand table. Hikvision-over-ONVIF continues on the proven Rules path, unchanged.</li>
+<li><b>ONVIF direction:</b> rule direction is now actually written to the camera and read back, instead of being silently dropped while reporting success.</li>
+<li><b>Hikvision intrusion write + enable:</b> field (intrusion) geometry writes now succeed, and a commissioned rule is correctly enabled so it fires.</li>
+<li><b>Geometry import:</b> importing a camera's existing geometry no longer errors.</li>
+</ul>
+<p>Existing cameras and recordings are preserved. Recommended upgrade: re-run the installer package or apply the online update.</p>
+</body></html>
