@@ -1,29 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). NOT public-distinct; mirrors stable. v3.0.71 ALL-CAMERAS FIX. Index index sha256:cdccfa16.",
+    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). Mirrors stable. v3.0.72. Index sha256:81fd0619.",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.71",
+    "version": "3.0.72",
     "channel": "dev",
-    "released_at": "2026-07-17T19:08:12Z",
+    "released_at": "2026-07-20T22:56:10Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.71.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.72.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.72",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.71 ALL-CAMERAS FIX INTERNAL - camera-agnostic ONVIF geometry (Rules+VAC interface-routed, Milesight & VAC-only cams) + ONVIF direction write + ISAPI intrusion-write/enable + import-async. No DB change. Internal test-bed channel.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
-    "changelog": "v3.0.71 ALL-CAMERAS FIX - camera-agnostic ONVIF/ISAPI geometry commissioning fixes for v3.0.70."
+    "release_notes": "v3.0.72 INTERNAL (fix for v3.0.70): object-class overlay via vendor_payload, fleet-agnostic ONVIF geometry read (SimpleItem/ElementItem, Polygon/PolygonConfiguration/Polyline, Transformation/Layout), space-less default-frame seed, ONVIF geometry-write for conformant cams (GET-echo gated), SeedBody canon-guard, Hik object-class unify. No DB change. Internal test-bed channel.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.72",
+    "changelog": "v3.0.72 - object-class overlay + fleet-agnostic ONVIF geometry read/write + space-less seed + canon-guard."
 }

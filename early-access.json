@@ -4,25 +4,25 @@
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.71",
+    "version": "3.0.72",
     "channel": "early-access",
-    "released_at": "2026-07-17T19:08:12Z",
+    "released_at": "2026-07-20T22:56:10Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.71.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.72.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.71",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.72",
             "install_target": "docker://iclab-platform"
         }
     ],
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.71 ALL-CAMERAS FIX (for v3.0.70): ICLab now profiles and commissions geometry on ANY camera by mechanism - ONVIF or ISAPI - never a brand table. Fixes: ONVIF cameras with no granular Rules interface (Milesight and similar) can now have line/area geometry written and confirmed via the VideoAnalytics configuration path; ONVIF rule direction is now actually written and read back instead of silently dropped; Hikvision intrusion (field) geometry writes now succeed and a commissioned rule is correctly enabled so it fires; importing a camera's existing geometry no longer errors. No database structure change; existing cameras and recordings are preserved. Multi-arch amd64+arm64 (index sha256:cdccfa16). Recommended upgrade: re-run the installer package or apply the online update.",
+    "release_notes": "v3.0.72 (fix for v3.0.70): Analytics classes such as person and vehicle now appear as labeled overlay boxes on live video and event snapshots; previously detections could arrive without a class label or box. ICLab reads existing analytics geometry from a wider range of ONVIF cameras regardless of the camera's internal format, and applies a sensible default frame for cameras that report geometry without a coordinate transform. Writing analytics geometry to ONVIF cameras that support it is now available, with a read-back confirmation so a rule is only reported as saved once the camera confirms it. Object classes are derived per camera from what the device reports. No database structure change; existing cameras and recordings are preserved. Multi-arch amd64 and arm64 (index sha256:81fd0619). Recommended upgrade: apply the online update or re-run the installer package.",
     "authorized": false
 }
