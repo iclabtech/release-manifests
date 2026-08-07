@@ -1,29 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). Mirrors stable. v3.0.72. Index sha256:81fd0619.",
+    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). Mirrors stable. v3.0.75. Index sha256:81fd0619.",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.72",
+    "version": "3.0.75",
     "channel": "dev",
-    "released_at": "2026-07-20T22:56:10Z",
+    "released_at": "2026-08-07T08:49:13Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.72.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.75.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.72",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.75",
             "install_target": "docker://iclab-platform"
         }
     ],
-    "db_migrations": false,
+    "db_migrations": true,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.72 INTERNAL (fix for v3.0.70): object-class overlay via vendor_payload, fleet-agnostic ONVIF geometry read (SimpleItem/ElementItem, Polygon/PolygonConfiguration/Polyline, Transformation/Layout), space-less default-frame seed, ONVIF geometry-write for conformant cams (GET-echo gated), SeedBody canon-guard, Hik object-class unify. No DB change. Internal test-bed channel.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.72",
-    "changelog": "v3.0.72 - object-class overlay + fleet-agnostic ONVIF geometry read/write + space-less seed + canon-guard."
+    "release_notes": "v3.0.75 INTERNAL: zone-scoped rule actions (detected zone + adjacent-zones option, protect_devices.zone_id in a dedicated startup transaction, zones devices API, Zone Management warning-devices section), split-by-camera widget series + bar graph type, multi-camera worker/connector triggers, zone quick-fill, retired-twin filter in the zone editor, video-wall composer column fix. Adds protect_devices.zone_id. Internal test-bed channel.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.75",
+    "changelog": "v3.0.75 - zone-scoped rule actions + split-by-camera series + bar graph widget."
 }
