@@ -1,29 +1,29 @@
 {
-    "_note": "dev channel - INTERNAL test-bed only (r310/minim1). Mirrors stable. v3.0.75. Index sha256:81fd0619.",
+    "_note": "dev channel - INTERNAL test-bed only. v3.0.76 Recording Toolbox. Index sha256:5a8b2216. Channel ruled INTERNAL by the operator (conditional; customer once the open recommendations clear).",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
-    "version": "3.0.75",
+    "version": "3.0.76",
     "channel": "dev",
-    "released_at": "2026-08-07T08:49:13Z",
+    "released_at": "2026-08-16T18:18:25Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
-    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.75.html",
+    "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.76.html",
     "critical_security": false,
     "payload_refs": [],
     "components": [
         {
             "name": "iclab-platform",
             "service": null,
-            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.75",
+            "files": "ghcr.io/identifycapacity/iclab-platform:3.0.76",
             "install_target": "docker://iclab-platform"
         }
     ],
-    "db_migrations": true,
+    "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.75 INTERNAL: zone-scoped rule actions (detected zone + adjacent-zones option, protect_devices.zone_id in a dedicated startup transaction, zones devices API, Zone Management warning-devices section), split-by-camera widget series + bar graph type, multi-camera worker/connector triggers, zone quick-fill, retired-twin filter in the zone editor, video-wall composer column fix. Adds protect_devices.zone_id. Internal test-bed channel.",
-    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.75",
-    "changelog": "v3.0.75 - zone-scoped rule actions + split-by-camera series + bar graph widget."
+    "release_notes": "v3.0.76 INTERNAL: Recording Viewer Toolbox - bind a floating toolbox to a camera tile to drive its recorded footage. Timeline strip with adaptive graduations from months to half-seconds, click-to-seek, pan and zoom. Transport with play, pause, ten-second skip, single-frame step and 0.25x to 2x speed. Hold Time carries a chosen timestamp across cameras. All Cameras dock present as a binding surface; synchronised multi-camera control not yet implemented. Fixes: H.265 footage now plays directly in capable browsers instead of the compatibility bridge; a failed playback attempt is now cancelled truthfully instead of starting later; a camera can be excluded from automatic optimisation individually. Known limitations: hour-long segments above roughly 300 MB may fail to open on Safari and Chrome (Firefox unaffected); only one recorded H.265 bridge stream can play system-wide; Windows playback unverified; export incomplete. No database change. Internal test-bed channel.",
+    "image": "ghcr.io/identifycapacity/iclab-platform:3.0.76",
+    "changelog": "v3.0.76 - Recording Viewer Toolbox: bind, seek, play and export recorded footage from the dashboard."
 }

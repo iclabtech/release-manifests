@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ICLab v3.0.76</title></head><body>
+<h1>ICLab Platform v3.0.76 — RECORDING TOOLBOX (INTERNAL)</h1>
+<p><em>Internal test-bed release. Image-only, no database change. Multi-arch amd64+arm64 (index sha256:5a8b2216).</em></p>
+<h2>New</h2>
+<ul>
+<li><b>Recording Viewer Toolbox:</b> a small floating toolbox you bind to a camera tile to drive its recorded footage. Bind by dragging it to a tile's connector or by clicking that connector; the tile shows a link badge and a playhead clock while bound. Unbinding returns the tile to live immediately.</li>
+<li><b>Timeline strip:</b> blue coverage band with adaptive graduations from months down to half-seconds; click to seek, drag to pan, wheel to zoom. Labels adapt to the zoom level instead of repeating a full date on every tick.</li>
+<li><b>Transport:</b> play, pause, ten-second skip, single-frame step, and 0.25x / 0.5x / 1x / 2x speed.</li>
+<li><b>Hold Time:</b> keeps the chosen timestamp while you move the toolbox from one camera to another, so a time found on one camera can be carried to the next.</li>
+<li><b>All Cameras dock:</b> a connector under the header for binding the toolbox to the whole dashboard. The binding surface is present in this release; synchronised multi-camera control is not yet implemented.</li>
+</ul>
+<h2>Fixed in this release</h2>
+<ul>
+<li>H.265 footage now plays directly in browsers that can decode it, instead of being routed through the compatibility bridge. This was the cause of blank recorded playback on several cameras.</li>
+<li>When playback cannot start in time, the failure message is now truthful: the attempt is cancelled rather than continuing in the background and starting later.</li>
+<li>A camera can be excluded from automatic optimisation individually. Previously the per-camera setting had no effect unless automatic optimisation was disabled for every camera.</li>
+<li>The bind connector now shows a highlight before you release, so binding is predictable rather than surprising.</li>
+<li>Toolbox layering, header alignment, control labels, and sub-second timeline labels corrected.</li>
+</ul>
+<h2>Known limitations</h2>
+<ul>
+<li><b>Large recordings:</b> hour-long segments from high-bitrate cameras (roughly above 300 MB) may fail to open on Safari and Chrome. Firefox is unaffected. Playing a shorter span, or a camera with a lower bitrate, works normally. A fix is in progress.</li>
+<li><b>One H.265 review stream at a time:</b> when the compatibility bridge is used, only one recorded H.265 stream can play across the whole system; a second viewer is asked to try again shortly.</li>
+<li><b>Windows:</b> recorded playback on Windows has not yet been verified for this release. Browsers without H.265 support fall back to the compatibility bridge.</li>
+<li>Export and the frame-step interaction with Hold Time are incomplete and are being addressed in follow-up work.</li>
+</ul>
+<p>Existing cameras and recordings are preserved. Internal channel only.</p>
+</body></html>
