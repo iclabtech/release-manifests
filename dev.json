@@ -1,12 +1,12 @@
 {
-    "_note": "dev channel - INTERNAL test-bed only. v3.0.76 Recording Toolbox. Index sha256:5a8b2216. Channel ruled INTERNAL by the operator (conditional; customer once the open recommendations clear).",
+    "_note": "dev channel - INTERNAL test-bed only. v3.0.76 Recording Toolbox, RE-SPUN 2026-08-16 to fix BUG-15 (unbounded diagnostic trace file). Index sha256:6c8c74bf, superseding sha256:5a8b2216. Same version number and same image tag by operator direction; the image behind the tag changed. Channel ruled INTERNAL by the operator (conditional; customer once the open recommendations clear).",
     "manifest_version": 2,
     "target_app": "iclab-platform",
     "package_type": "bundle",
     "platform": "any",
     "version": "3.0.76",
     "channel": "dev",
-    "released_at": "2026-08-16T18:18:25Z",
+    "released_at": "2026-08-16T18:52:35Z",
     "min_from_version": "3.0.0",
     "min_updater_version": "2.0.0",
     "changelog_url": "https://identifycapacity.github.io/release-manifests/changelog/3.0.76.html",
@@ -23,7 +23,7 @@
     "db_migrations": false,
     "rollback_supported": true,
     "estimated_size_mb": 800,
-    "release_notes": "v3.0.76 INTERNAL: Recording Viewer Toolbox - bind a floating toolbox to a camera tile to drive its recorded footage. Timeline strip with adaptive graduations from months to half-seconds, click-to-seek, pan and zoom. Transport with play, pause, ten-second skip, single-frame step and 0.25x to 2x speed. Hold Time carries a chosen timestamp across cameras. All Cameras dock present as a binding surface; synchronised multi-camera control not yet implemented. Fixes: H.265 footage now plays directly in capable browsers instead of the compatibility bridge; a failed playback attempt is now cancelled truthfully instead of starting later; a camera can be excluded from automatic optimisation individually. Known limitations: hour-long segments above roughly 300 MB may fail to open on Safari and Chrome (Firefox unaffected); only one recorded H.265 bridge stream can play system-wide; Windows playback unverified; export incomplete. No database change. Internal test-bed channel.",
+    "release_notes": "v3.0.76 INTERNAL: Recording Viewer Toolbox - bind a floating toolbox to a camera tile to drive its recorded footage. Timeline strip with adaptive graduations from months to half-seconds, click-to-seek, pan and zoom. Transport with play, pause, ten-second skip, single-frame step and 0.25x to 2x speed. Hold Time carries a chosen timestamp across cameras. All Cameras dock present as a binding surface; synchronised multi-camera control not yet implemented. Fixes: H.265 footage now plays directly in capable browsers instead of the compatibility bridge; a failed playback attempt is now cancelled truthfully instead of starting later; a camera can be excluded from automatic optimisation individually; a diagnostic trace file written during recorded playback no longer grows without limit and is now capped and rotated. Known limitations: hour-long segments above roughly 300 MB may fail to open on Safari and Chrome (Firefox unaffected); only one recorded H.265 bridge stream can play system-wide; Windows playback unverified; export incomplete. No database change. Internal test-bed channel.",
     "image": "ghcr.io/identifycapacity/iclab-platform:3.0.76",
     "changelog": "v3.0.76 - Recording Viewer Toolbox: bind, seek, play and export recorded footage from the dashboard."
 }
