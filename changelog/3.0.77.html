@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ICLab v3.0.77</title></head><body>
+<h1>ICLab Platform v3.0.77 — ALERTING AND SYSTEM WATCHDOG</h1>
+<p><em>Customer release. Adds one database column; existing cameras, zones, users and recordings are preserved. Multi-arch amd64+arm64 (index sha256:358436bc).</em></p>
+
+<h2>What this release is about</h2>
+<p>When something stops working, the system now says so. Several parts of ICLab were measuring problems correctly and reporting nothing — a deterrent that resolved no devices, a disk filling up, a camera clock drifting out of sync. This release makes those conditions reach a person.</p>
+
+<h2>New</h2>
+<ul>
+<li><b>Host disk pressure reaches the admin messenger.</b> When the disk holding recordings passes a warning or critical level, a message appears in the messenger and, when email is configured, arrives by email as well.</li>
+<li><b>Camera clock drift is reported.</b> A camera whose clock is significantly out of sync is named in the messenger, with the measured drift, instead of only appearing in a log file.</li>
+<li><b>Detection-pace monitoring.</b> The detection chain now measures how fast it is actually running, not just how fast it was configured to run, so a chain that has slowed down can be detected.</li>
+<li><b>Per-device selection for Ubiquiti Protect.</b> When adding a Protect gateway you now choose exactly which cameras, sirens and floodlights to import, using the same left-to-right picker used elsewhere in ICLab.</li>
+</ul>
+
+<h2>Fixed in this release</h2>
+<ul>
+<li><b>Deterrents no longer report success over a no-op.</b> If a rule cannot resolve the devices it should fire, the action is now recorded as a failure that names the camera and the reason, instead of appearing to have worked. This was the cause of sirens and floodlights that were reported as fired but did nothing.</li>
+<li><b>Zone-aware alerts resolve their devices.</b> An alert raised during the grace period now carries the cameras it relates to, so warning devices attached to that zone are found.</li>
+<li><b>The whole deterrent set fires as one burst.</b> Every configured warning device for an event is dispatched together rather than in sequence.</li>
+<li><b>Duplicate Ubiquiti gateway removed.</b> Manually added devices now inherit the correct gateway, so a single gateway appears in settings instead of two.</li>
+<li><b>System messages are readable.</b> Watchdog notifications now appear as sentences in the messenger rather than as raw technical data.</li>
+<li><b>Support bundles capture ingest failures.</b> The log that carries an ingest failure is now collected and pre-filtered, so a failure is visible in the bundle without needing shell access to the machine.</li>
+<li><b>Installer packages publish the ports the product needs.</b> Streaming ingest, inbound webhooks and secure site-to-site connections were not being published by the installer, so those features could not work on an installed system even though the product supported them. All are now included.</li>
+<li><b>Upgrades on Windows keep encrypted credentials.</b> An upgrade could previously start with a fresh encryption key, leaving stored integration credentials unreadable. The upgrade now keeps the existing key, and refuses to guess when it cannot check.</li>
+</ul>
+
+<h2>Known limitations</h2>
+<ul>
+<li><b>Host health monitoring is not included yet.</b> Disk pressure is reported, but processor and memory exhaustion on the host machine are not yet monitored. That work is designed and not yet built.</li>
+<li><b>Large recordings:</b> hour-long segments from high-bitrate cameras (roughly above 300 MB) may fail to open on Safari and Chrome. Firefox is unaffected. Playing a shorter span, or a camera with a lower bitrate, works normally.</li>
+<li><b>One H.265 review stream at a time</b> when the compatibility bridge is used; a second viewer is asked to try again shortly.</li>
+<li><b>Duplicate deterrent dispatch.</b> On some events the warning devices are triggered twice in quick succession. The devices fire correctly; the repeat is being removed in follow-up work.</li>
+<li><b>Recorded playback on Windows</b> has not yet been verified for this release.</li>
+</ul>
+
+<p>Recommended upgrade: apply the online update, or re-run the installer package.</p>
+</body></html>
