@@ -3,24 +3,24 @@
   "target_app": "iclab-platform",
   "package_type": "bundle",
   "platform": "any",
-  "version": "3.0.78",
+  "version": "3.0.80",
   "channel": "dev",
-  "released_at": "2026-08-26T13:00:00Z",
+  "released_at": "2026-09-09T06:04:03Z",
   "min_from_version": "3.0.0",
-  "min_updater_version": "3.0.77",
-  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.78.html",
+  "min_updater_version": "3.0.78",
+  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.80.html",
   "critical_security": false,
   "payload_refs": [],
   "components": [
     {
       "name": "iclab-platform",
       "service": null,
-      "files": "ghcr.io/iclabtech/iclab-platform:3.0.78",
+      "files": "ghcr.io/iclabtech/iclab-platform:3.0.80",
       "install_target": "docker://iclab-platform"
     }
   ],
-  "db_migrations": true,
+  "db_migrations": false,
   "rollback_supported": true,
   "estimated_size_mb": 800,
-  "release_notes": "v3.0.78: Virtual Button pages for external VMS embedding - each virtual-button widget can mint a no-login page URL (plain HTTP, token-secured) for use as a Web Page object in NX Witness and similar consoles; buttons look and behave exactly like the dashboard widget, with per-button token rotation and a whole-page revoke. Alert Manager manual device registration is restored (adding another siren failed in 3.0.77). The video codec indicator and playback routing now follow the stream actually being played, not the camera's main track. Manual RTSP camera add no longer freezes silently at Adding... (defect present since 3.0.63); the dialog reports failures and times out honestly. The default update endpoint moved to the ICLab Technologies organization; the previous endpoint is served again for existing installations. Images are published to ghcr.io/iclabtech and the previous registry namespace. This release adds two database tables and two columns; existing cameras, zones, users and recordings are preserved. Multi-arch amd64 and arm64. Recommended upgrade: apply the online update or re-run the installer package."
+  "release_notes": "v3.0.80: The public Virtual Button page is now a projection of server truth - the page performs ZERO time arithmetic and the server computes the green/gray fire state on its own single clock, so the page reads correctly on any machine whatever that machine's clock says. Customer and site names are removed from everything ICLab ships, and a blocking check now keeps them out rather than relying on a one-time scrub. Product identity and fetch path complete their move to ICLab Technologies: images are published to ghcr.io/iclabtech only, and the previous registry namespace is no longer dual-published. NOTE FOR INSTALLATIONS BELOW 3.0.78: the default update endpoint moved to the ICLab Technologies organization at 3.0.78, so a bed still on 3.0.77 or earlier reads the previous endpoint and will not be offered this release; reach 3.0.78 or later first, or set ICLAB_UPDATE_MANIFEST_URL to the current endpoint. This release adds NO database migrations - the schema is unchanged from 3.0.78. Multi-arch amd64 and arm64."
 }
