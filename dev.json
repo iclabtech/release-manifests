@@ -1,9 +1,9 @@
 {
-  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.81.html",
+  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.82.html",
   "channel": "dev",
   "components": [
     {
-      "files": "ghcr.io/iclabtech/iclab-platform:3.0.81",
+      "files": "ghcr.io/iclabtech/iclab-platform:3.0.82",
       "install_target": "docker://iclab-platform",
       "name": "iclab-platform",
       "service": null
@@ -13,14 +13,14 @@
   "db_migrations": true,
   "estimated_size_mb": 800,
   "manifest_version": 2,
-  "min_from_version": "3.0.0",
-  "min_updater_version": "3.0.75",
+  "min_from_version": "3.0.81",
+  "min_updater_version": "3.0.81",
   "package_type": "bundle",
   "payload_refs": [],
   "platform": "any",
-  "release_notes": "v3.0.81: Camera brands Positivo, Yudor and Hoem/Hunt are recognised and linked again. TP-Link VIGI S345ZI is homologated (smart events and Performance Matrix chips), with an ONVIF PullPoint session fix, and camera events are now translated from the homologation profile. New PTZ control: click-to-centre, area zoom, presets and keyboard control. Intelbras dome cameras authenticate with WSSE and have a homologation profile. The image ships compiled code only, with no Python source in any layer. The upgraded-database schema check now completes with no missing indexes. DATABASE MIGRATIONS: upgrading from 3.0.77 or earlier applies three schema migrations (none since 3.0.78), and 3.0.81 adds the integrations.selected_device_ids column at boot. Take a database backup before applying, as you would for any schema change. Multi-arch amd64 and arm64.",
-  "released_at": "2026-11-18T19:34:57Z",
+  "release_notes": "ICLab Platform 3.0.82 improves camera events, recording and retention settings, ONVIF clock and authentication handling, managed recording paths, and advanced PTZ controls. Database migrations apply on the supported 3.0.81 upgrade path. Back up the database, configuration and recordings first. Known Linux limitations: the updater may be unable to contact its Docker proxy and may report the wrong installed version. Until corrected, use the verified online installer for manual upgrade. Federation identity backfill can be incomplete even when health reports the schema as complete. Existing TimescaleDB columnstore core files can consume substantial disk space. Check available disk space before upgrading affected installations.",
+  "released_at": "2026-11-22T16:25:47Z",
   "rollback_supported": true,
   "target_app": "iclab-platform",
-  "version": "3.0.81"
+  "version": "3.0.82"
 }
