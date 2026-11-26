@@ -1,9 +1,9 @@
 {
-  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.82.html",
+  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.83.html",
   "channel": "dev",
   "components": [
     {
-      "files": "ghcr.io/iclabtech/iclab-platform:3.0.82",
+      "files": "ghcr.io/iclabtech/iclab-platform:3.0.83",
       "install_target": "docker://iclab-platform",
       "name": "iclab-platform",
       "service": null
@@ -13,14 +13,14 @@
   "db_migrations": true,
   "estimated_size_mb": 800,
   "manifest_version": 2,
-  "min_from_version": "3.0.81",
-  "min_updater_version": "3.0.81",
+  "min_from_version": "3.0.80",
+  "min_updater_version": "3.0.80",
   "package_type": "bundle",
   "payload_refs": [],
   "platform": "any",
-  "release_notes": "ICLab Platform 3.0.82 improves camera events, recording and retention settings, ONVIF clock and authentication handling, managed recording paths, and advanced PTZ controls. Database migrations apply on the supported 3.0.81 upgrade path. Back up the database, configuration and recordings first. Known Linux limitations: the updater may be unable to contact its Docker proxy and may report the wrong installed version. Until corrected, use the verified online installer for manual upgrade. Federation identity backfill can be incomplete even when health reports the schema as complete. Existing TimescaleDB columnstore core files can consume substantial disk space. Check available disk space before upgrading affected installations.",
-  "released_at": "2026-11-22T16:25:47Z",
+  "release_notes": "ICLab Platform 3.0.83 adds native Dahua and Intelbras camera and recorder integration alongside ONVIF/RTSP: device recognition, events and video-analytics rules, PTZ and camera settings, face, plate and people analytics, audio and talkback, alarm outputs, on-device recordings and files, and device administration for traffic, access, intercom, thermal, radar, display and environment devices. Features depend on each device's reported capabilities and your permissions; checks on physical devices are still in progress, so support on every model and firmware is not yet confirmed. It also fixes TP-Link VIGI analytics rules, PTZ responsiveness, Windows playback, event delivery behind Docker Desktop and online updates, WebRTC in the offline Windows installer, recording schedules in local time, camera event-connection recovery, and the updater's reported version. Live video, WebRTC and recording playback now enforce view and recordings permissions. Third-party and OS components are updated with published security fixes. Database migrations apply on the supported upgrade path from 3.0.80 or later. Back up the database, configuration and recordings first. Known limitations: a few bundled Docker Compose and MediaMTX components still carry security findings without a fixed release in this version; existing TimescaleDB columnstore core files can consume substantial disk space, so check free disk space before upgrading.",
+  "released_at": "2026-11-26T10:16:49Z",
   "rollback_supported": true,
   "target_app": "iclab-platform",
-  "version": "3.0.82"
+  "version": "3.0.83"
 }
