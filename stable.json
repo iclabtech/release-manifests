@@ -1,9 +1,9 @@
 {
-  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.83.html",
+  "changelog_url": "https://iclabtech.github.io/release-manifests/changelog/3.0.84.html",
   "channel": "stable",
   "components": [
     {
-      "files": "ghcr.io/iclabtech/iclab-platform:3.0.83",
+      "files": "ghcr.io/iclabtech/iclab-platform:3.0.84",
       "install_target": "docker://iclab-platform",
       "name": "iclab-platform",
       "service": null
@@ -18,9 +18,9 @@
   "package_type": "bundle",
   "payload_refs": [],
   "platform": "any",
-  "release_notes": "ICLab Platform 3.0.83 adds native Dahua and Intelbras camera and recorder integration alongside ONVIF/RTSP: device recognition, events and video-analytics rules, PTZ and camera settings, face, plate and people analytics, audio and talkback, alarm outputs, on-device recordings and files, and device administration for traffic, access, intercom, thermal, radar, display and environment devices. Features depend on each device's reported capabilities and your permissions; checks on physical devices are still in progress, so support on every model and firmware is not yet confirmed. It also fixes TP-Link VIGI analytics rules, PTZ responsiveness, Windows playback, event delivery behind Docker Desktop and online updates, WebRTC in the offline Windows installer, recording schedules in local time, camera event-connection recovery, and the updater's reported version. Live video, WebRTC and recording playback now enforce view and recordings permissions. Third-party and OS components are updated with published security fixes. Database migrations apply on the supported upgrade path from 3.0.80 or later. Back up the database, configuration and recordings first. Known limitations: a few bundled Docker Compose and MediaMTX components still carry security findings without a fixed release in this version; existing TimescaleDB columnstore core files can consume substantial disk space, so check free disk space before upgrading.",
-  "released_at": "2026-11-26T10:16:49Z",
+  "release_notes": "BEFORE YOU UPDATE: (1) Back up the ICLab database first. This version changes the database, and going back to 3.0.83 is possible only by restoring that backup. (2) A Hubitat hub that sends its readings over MQTT stops sending until you type its name and token into the MQTT Link app: the user is the hub's name exactly as typed in ICLab, the password is the hub's Maker API token, the port is 8883 (encrypted). The full steps are in the change page. NEW IN 3.0.84: Dahua and Intelbras cameras: rules can be created, edited and deleted from ICLab on the Intelbras VIP-5220-SD-IR (firmware 2.810) and VIP-3260-Z-IA (firmware 2.840), events carry the rule name, direction and object class, camera Reboot works, and a restarted camera no longer stays \"Unreachable\". Video: a camera whose clock jumps back no longer makes the live picture flicker, and Smooth (HLS) video works on ports other than 443. IoT: Triton Ultra sensors can be added as a hub, with their own alarms in Live Events; Hubitat hubs can send readings over MQTT, and sensors over HTTP with a key of their own; every reading has one name for all brands. Rules with an IF now check the device and reading you picked. KNOWN LIMITATIONS: some bundled system, Docker Compose and MediaMTX components still carry security findings; they are planned for the next versions. Updates are supported from 3.0.80 or later.",
+  "released_at": "2026-12-28T09:36:04Z",
   "rollback_supported": true,
   "target_app": "iclab-platform",
-  "version": "3.0.83"
+  "version": "3.0.84"
 }
